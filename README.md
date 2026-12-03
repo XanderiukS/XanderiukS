@@ -1,82 +1,95 @@
-<h1 align="center">Hi, I'm Alexander 👋</h1>
+<h1 align="center">Daniel Alexander Oliva Estrada</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=600&lines=Systems+Engineering+Student;Aspiring+DevOps+Engineer+%F0%9F%9A%80;Linux+%C2%B7+Docker+%C2%B7+Kubernetes+%C2%B7+Terraform;Automating+all+the+things" alt="Typing SVG" />
+  <b>Systems Engineering Student · Aspiring DevOps Engineer & Software Developer</b><br/>
+  Guatemala 🇬🇹
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alexander-oliva-estrada">
-    <img src="https://img.shields.io/badge/LinkedIn-alexander--oliva--estrada-89B4FA?style=for-the-badge&logo=linkedin&logoColor=1E1E2E&labelColor=CBA6F7" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-89B4FA?style=for-the-badge&logo=linkedin&logoColor=1E1E2E&labelColor=CBA6F7" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Guatemala_🇬🇹-A6E3A1?style=for-the-badge&labelColor=1E1E2E" />
-</p>
-
-```bash
-$ whoami
-> Daniel Alexander Oliva Estrada — XanderiukS
-
-$ cat about_me.txt
-> Systems Engineering student who loves breaking things in a terminal
-> and figuring out how to rebuild them automatically.
-> Focused on Linux, containers, infrastructure as code and the cloud.
-
-$ cat /etc/education
-> Systems Engineering — Universidad de Occidente (4th year)
-
-$ systemctl status career
-● career.service - Path to DevOps Engineer
-   Active: active (learning) — Linux, Docker, Kubernetes, Terraform, CI/CD, AWS
-
-$ echo $LOCATION
-> Guatemala 🇬🇹
-```
-
-## 🎯 Goal
-
-Become a **DevOps Engineer** — building reliable infrastructure, automating deployments and making systems that scale without drama.
-
-## 🛠️ Tech Stack
-
-**Tools I use**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,bash,powershell,windows,git,github,vscode,latex&theme=dark" />
-</p>
-
-**Currently learning — DevOps roadmap 🗺️**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,aws,githubactions&theme=dark" />
-</p>
-
-## 🗺️ Roadmap
-
-| Phase | Focus | Status |
-|:-----:|-------|:------:|
-| 1 | Linux, networking & scripting | 🟢 In progress |
-| 2 | Docker & Kubernetes | 🟡 Up next |
-| 3 | Terraform & Infrastructure as Code | ⚪ Planned |
-| 4 | CI/CD & AWS | ⚪ Planned |
-
-## 🚧 Currently working on
-
-- 📚 Following a 10-month DevOps learning plan
-- 🧪 Building portfolio projects: containerized apps, Terraform on AWS, CI/CD pipelines
-- 🎓 University projects: a role-based ticket/task management system and an image filter app
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=XanderiukS&show_icons=true&theme=catppuccin_mocha&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XanderiukS&layout=compact&theme=catppuccin_mocha&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=XanderiukS&background=1E1E2E&border=1E1E2E&ring=CBA6F7&fire=FAB387&currStreakNum=CDD6F4&sideNums=CDD6F4&currStreakLabel=CBA6F7&sideLabels=89B4FA&dates=6C7086&stroke=313244" />
+  <a href="https://github.com/XanderiukS">
+    <img src="https://img.shields.io/badge/GitHub-XanderiukS-CDD6F4?style=for-the-badge&logo=github&logoColor=1E1E2E&labelColor=A6E3A1" />
+  </a>
+  <img src="https://img.shields.io/badge/Open_to-Junior_DevOps_%7C_Junior_Developer-F9E2AF?style=for-the-badge&labelColor=1E1E2E" />
 </p>
 
 ---
 
+## About Me
+
+I'm a fourth-year Systems Engineering student at **Universidad de Occidente** (Guatemala) and a **Remote Support Technician at iUNGO**, building a career in **DevOps and software development**. My day-to-day work in production support gave me hands-on experience with incident response, scripting and multi-site infrastructure.
+
+Now I'm working on both sides of the pipeline: building web applications with **Angular** and **.NET**, and learning how to containerize, automate and deploy them with **Docker, Terraform, CI/CD and AWS**. I learn by building, and every topic I study ends with a hands-on project published here.
+
+```bash
+$ whoami
+Daniel Alexander Oliva Estrada
+
+$ cat profile.yaml
+role:      Remote Support Technician @ iUNGO
+studies:   Systems Engineering (4th year)
+goal:      DevOps Engineer & Software Developer
+devops:    [Linux, Docker, Kubernetes, Terraform, CI/CD, AWS]
+dev:       [Angular, TypeScript, C#, .NET]
+location:  Guatemala
+```
+
+## Experience
+
+**Remote Support Technician** — iUNGO · Guatemala
+<sub>`START_YEAR` – Present · Promoted from Help Desk Technician</sub>
+
+- Provide remote technical support for POS and Kitchen Display Systems in restaurants across **Guatemala, Honduras, El Salvador and Nicaragua**
+- Troubleshoot terminals, services and XML-based configurations in production environments
+- Work within a **PCI-DSS compliant** environment, following SLA targets and structured escalation workflows
+- Automate repetitive support tasks with **PowerShell** scripts and **Excel**-based tooling
+- Support **SAP** users and administration tasks
+
+**Help Desk Technician** — iUNGO · Guatemala
+<sub>`START_YEAR` – `END_YEAR`</sub>
+
+- First-line technical support, ticket triage and issue resolution
+
+## Technical Skills
+
+| Area | Technologies |
+|------|--------------|
+| **Operating Systems** | <img src="https://skillicons.dev/icons?i=linux,windows&theme=dark" height="36" /> |
+| **Scripting & Automation** | <img src="https://skillicons.dev/icons?i=bash,powershell&theme=dark" height="36" /> |
+| **Enterprise Systems** | <img src="https://img.shields.io/badge/SAP-1E1E2E?style=for-the-badge&logo=sap&logoColor=89B4FA" /> <img src="https://img.shields.io/badge/POS_%2F_KDS-1E1E2E?style=for-the-badge" /> <img src="https://img.shields.io/badge/Excel_Automation-1E1E2E?style=for-the-badge" /> |
+| **Version Control & Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,latex&theme=dark" height="36" /> |
+| **Learning — DevOps** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,aws,githubactions&theme=dark" height="36" /> |
+| **Learning — Development** | <img src="https://skillicons.dev/icons?i=angular,ts,html,css,cs,dotnet&theme=dark" height="36" /> |
+
+## Featured Projects
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [**Ticket Management System**](https://github.com/XanderiukS/REPO_NAME) | Task and ticket tracking with role-based access control | `TECH` `TECH` |
+| [**Image Filter App**](https://github.com/XanderiukS/REPO_NAME) | Application for applying filters and transformations to images | `TECH` `TECH` |
+| [**Full Stack + DevOps Project**](https://github.com/XanderiukS/REPO_NAME) | *Coming soon*: Angular frontend + .NET API, containerized with Docker and deployed to AWS through a CI/CD pipeline | `Angular` `.NET` `Docker` `AWS` |
+
+## Learning Roadmap
+
+**DevOps**
+
+- [ ] Linux, networking and shell scripting
+- [ ] Containers with Docker and Kubernetes
+- [ ] Infrastructure as Code with Terraform
+- [ ] CI/CD pipelines and AWS
+
+**Development**
+
+- [ ] TypeScript and Angular fundamentals
+- [ ] C# and REST APIs with ASP.NET Core
+- [ ] Databases and Entity Framework
+- [ ] Full stack app: Angular + .NET
+
+## GitHub Activity
+
 <p align="center">
-  <i>"If you do it twice, automate it."</i>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=XanderiukS&show_icons=true&theme=catppuccin_mocha&hide_border=true&count_private=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XanderiukS&layout=compact&theme=catppuccin_mocha&hide_border=true" />
 </p>
